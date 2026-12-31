@@ -1,0 +1,23 @@
+1
+00:00:00,534 --> 00:00:03,535
+Three doors are glowing in front of you.
+
+2
+00:00:03,535 --> 00:00:07,804
+Pick the one that matches the life you are stepping into next.
+
+3
+00:00:07,804 --> 00:00:11,675
+111 for a bold new stream of income.
+
+4
+00:00:11,675 --> 00:00:15,392
+777 for magnetic overflow.
+
+5
+00:00:15,392 --> 00:00:18,557
+888 for lasting prosperity.
+
+6
+00:00:18,557 --> 00:00:27,056
+Comment 111, 777, or 888 to claim your next chapter.
